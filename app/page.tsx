@@ -26,9 +26,9 @@ const featuredSeries = [
     name: 'Crownlocked Heirs',
     href: '/CrownlockedHeirs',
     cover:
-      'https://sfo.cloud.appwrite.io/v1/storage/buckets/6aabf091000da4dc7980/files/6aabf396003b238d5d33/view?project=6a0b4638002a71c2b8ec',
+      'https://sfo.cloud.appwrite.io/v1/storage/buckets/6a50ff920031640f71bd/files/drakon-prince-cover/view?project=6a0b4638002a71c2b8ec',
     cardImage:
-      'https://sfo.cloud.appwrite.io/v1/storage/buckets/6aabf091000da4dc7980/files/6aabf396003b238d5d33/view?project=6a0b4638002a71c2b8ec',
+      'https://sfo.cloud.appwrite.io/v1/storage/buckets/6a50ff920031640f71bd/files/drakon-prince-cover/view?project=6a0b4638002a71c2b8ec',
     alt: 'Drakon Prince by Jamie McFarlane',
     className: 'crownlocked',
   },
